@@ -81,7 +81,7 @@ slides = []
 slides.append(page(f"""
 {photo(P_COVER, "Görsel: CLAAS")}
 <h1 style="margin-top:44px">Saatte <span class="amber">70 ton</span> saman!</h1>
-<p class="lead">Claas'ın yeni balya makinesi CUBIX, Agritechnica'nın iki altın madalyasından birini aldı. Hem de daha seri üretime geçmeden. Peki onu bu kadar özel yapan ne?</p>
+<p class="lead">Claas CUBIX, Agritechnica'nın iki altın madalyasından birini seri üretime geçmeden aldı. Sırrı ne?</p>
 <p class="swipe">KAYDIR →</p>
 """, dark=True, idx=1, total=N, kicker="Agritechnica 2025 · Altın madalya"))
 
@@ -89,14 +89,14 @@ slides.append(page(f"""
 slides.append(page("""
 <h2>Rakamlarla CUBIX</h2>
 <div class="grid">
- <div class="cell"><div class="num">70 t/sa</div><div class="lbl">dakikada 1 tondan fazla saman (FINECUT bıçaklarla 50 t/sa)</div></div>
- <div class="cell"><div class="num">120×90 cm</div><div class="lbl">balyanın kesiti</div></div>
- <div class="cell"><div class="num">210 kg/m³</div><div class="lbl">sabit balya yoğunluğu, en yüksek 235 kg/m³</div></div>
- <div class="cell"><div class="num">±%2</div><div class="lbl">balya ağırlığı farkı, tartı olmadan</div></div>
+ <div class="cell"><div class="num">70 t/sa</div><div class="lbl">dakikada 1 tondan fazla saman</div></div>
+ <div class="cell"><div class="num">120×90 cm</div><div class="lbl">balya kesiti</div></div>
+ <div class="cell"><div class="num">210 kg/m³</div><div class="lbl">sabit yoğunluk (en yüksek 235)</div></div>
+ <div class="cell"><div class="num">±%2</div><div class="lbl">balya ağırlığı farkı, tartısız</div></div>
  <div class="cell"><div class="num">6</div><div class="lbl">düğümleyici, ip artığı sıfır</div></div>
- <div class="cell"><div class="num">2027</div><div class="lbl">yılın son çeyreğinde seri üretim</div></div>
+ <div class="cell"><div class="num">2027</div><div class="lbl">seri üretim, son çeyrek</div></div>
 </div>
-<div class="box"><div class="t">Gözünüzde canlansın</div><p>2,45 m boyundaki bir balya bu yoğunlukta yaklaşık 550 kg gelir. Saatte 70 ton, dakikada iki balyadan fazla demek!</p></div>
+<div class="box"><div class="t">Gözünüzde canlansın</div><p>2,45 m'lik bir balya ≈ 550 kg. Saatte 70 ton = dakikada 2 balyadan fazla.</p></div>
 <p class="note" style="margin-top:18px">Değerler: Claas, 9 Kasım 2025. Balya örneği bizim hesabımız.</p>
 """, idx=2, total=N, kicker=K))
 
@@ -104,22 +104,22 @@ slides.append(page("""
 slides.append(page(f"""
 <h2>Gücün sırrı: iki volan</h2>
 <div style="margin-top:34px">{SVG_DRIVE}</div>
-<p class="body" style="font-size:29px;margin-top:24px">Volan, dönerken enerji biriktiren ağır bir tekerdir. Piston samanı sıkıştırırken bu enerjiyi bir anda verir. Çalıştırınca önce volanlar sırayla hızlanıyor, sonra piston, en son rotor giriyor. Böylece kalkışta traktörden çok daha az güç isteniyor.</p>
+<p class="body" style="font-size:31px;margin-top:26px">Volan, dönerken enerji biriktiren ağır bir teker. Piston samanı sıkıştırırken bu enerjiyi verir. Kalkışta önce volanlar sırayla, sonra piston, en son rotor devreye girer: traktörden çok daha az güç istenir.</p>
 <p class="note" style="margin-top:10px">Basitleştirilmiş şema, ölçeksiz. Kaynak: Claas.</p>
 """, idx=3, total=N, kicker=K, foot_note="Çizim"))
 
-# 4 Kesme cıvatası
+# 4 Sigorta cıvatası
 slides.append(page(f"""
 <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:40px">
- <h2 style="margin-top:0">Kesme cıvatası<br>tarihe karışıyor</h2>{SVG_BOLT}
+ <h2 style="margin-top:0">Sigorta cıvatası<br>tarihe karışıyor</h2>{SVG_BOLT}
 </div>
-<p class="body">Klasik balya makinesinde aşırı yük gelince kesme cıvatası kopar. Tıpkı eski tip eriyen sigorta gibi: makineyi korur ama durdurur, cıvatayı değiştirmeden devam edemezsiniz. CUBIX'te ise "otomatik sigorta" var:</p>
+<p class="body">Klasik balya makinesinde aşırı yükte sigorta cıvatası kopar: makine korunur ama durur. CUBIX'te ise:</p>
 <ul class="pts">
- <li>Aşırı yükte iki volan, elektrohidrolik kavramalarla anında ayrılıyor.</li>
- <li>Piston aynı anda frenleniyor.</li>
- <li>Yabancı cisimlerin vereceği hasar önleniyor, makine kısa sürede yeniden çalışıyor.</li>
+ <li>Volanlar, elektrohidrolik kavramalarla anında ayrılır.</li>
+ <li>Piston aynı anda frenlenir.</li>
+ <li>Yabancı cisim hasarı önlenir, makine hızla yeniden çalışır.</li>
 </ul>
-<div class="box"><div class="t">Akıllıca bir ayrıntı</div><p>Makine kapanırken piston belirli bir noktada durduruluyor. Yeniden çalışınca ilk hareketi boşta yapıyor, yük ondan sonra geliyor.</p></div>
+<div class="box"><div class="t">Akıllıca bir ayrıntı</div><p>Kapanırken piston belirli bir noktada durur. Yeniden çalışınca ilk hareketi boşta yapar, yük sonra gelir.</p></div>
 """, idx=4, total=N, kicker=K))
 
 # 5 Sensörler
@@ -127,39 +127,39 @@ slides.append(page(f"""
 <h2>Makine yükü hissediyor</h2>
 <div style="margin-top:28px">{SVG_TORQUE}</div>
 <ul class="pts" style="margin-top:4px">
- <li>Sensörler şanzımanlardaki zorlanmayı anbean ölçüyor. Yapay zekâ destekli yazılım, balyanın sıkılığını ve boyunu buna göre ayarlıyor.</li>
- <li>Tıkanma yaklaşırsa rotor ve toplayıcı kendiliğinden ayrılıyor. Claas'a göre arıza duruşlarının %80'ine kadarı böyle önleniyor.</li>
- <li>Traktörün hızını bile makine ayarlıyor. Sürücü sadece "en sıkı balya" ya da "en yüksek verim" seçiyor.</li>
+ <li>Sensörler şanzımanlardaki zorlanmayı anbean ölçer; yapay zekâ destekli yazılım balyanın sıkılığını ve boyunu ayarlar.</li>
+ <li>Tıkanma yaklaşınca rotor ve toplayıcı kendiliğinden ayrılır. Claas'a göre arıza duruşlarının %80'ine kadarı önlenir.</li>
+ <li>Traktörün hızını da makine ayarlar. Sürücü yalnızca "en sıkı balya" ya da "en yüksek verim" seçer.</li>
 </ul>
-<div class="box"><div class="t">Neden önemli?</div><p>550 kg'lık balyada ±%2, yalnızca ±11 kg demek. Balyalar bu kadar eşit olunca kamyon, yük sınırını aşmadan tam doldurulabiliyor.</p></div>
+<div class="box"><div class="t">Neden önemli?</div><p>±%2, 550 kg'lık balyada ±11 kg demek. Kamyon, yük sınırını aşmadan tam dolar.</p></div>
 """, idx=5, total=N, kicker=K))
 
 # 6 Düğüm
 slides.append(page("""
 <h2>Düğüm bile yeniden tasarlandı</h2>
-<p class="body">Claas'ın balya hikâyesi 1921'de aldığı düğüm kancası patentiyle başlıyor. Yüz yıl sonra düğümü baştan düşündüler.</p>
+<p class="body">Claas'ın balya hikâyesi 1921'deki düğüm kancası patentiyle başladı. Şimdi düğümü baştan düşündüler.</p>
 <div class="grid" style="grid-template-columns:1fr 1fr 1fr;margin-top:34px">
  <div class="cell" style="border-right:2px solid var(--rule)"><div class="num">~%70</div><div class="lbl">ipin düğümden sonra koruduğu dayanım</div></div>
  <div class="cell" style="padding-left:28px;border-right:2px solid var(--rule)"><div class="num">2</div><div class="lbl">her bağlamada atılan ilmek</div></div>
  <div class="cell" style="padding-left:28px"><div class="num">0</div><div class="lbl">ip artığı</div></div>
 </div>
-<div class="box"><div class="t">Örnekle</div><p>100 kg'a dayanan bir ip, düğümlendikten sonra da yaklaşık 70 kg'a dayanıyor. Claas'a göre bu, yaygın Deering tipi düğümleyicilerden belirgin şekilde daha iyi.</p></div>
-<p class="body" style="font-size:31px">Sonuç: Aynı iple daha sıkı balya ya da aynı balya için daha ucuz ip. Schumacher Grubu ile geliştirilen bu düğümleyiciden makinede 6 tane var.</p>
+<div class="box"><div class="t">Örnekle</div><p>100 kg taşıyan ip, düğümden sonra da ~70 kg taşır. Claas'a göre bu, yaygın Deering tipinden belirgin şekilde iyi.</p></div>
+<p class="body">Sonuç: aynı iple daha sıkı balya ya da daha ucuz ip.</p>
 """, idx=6, total=N, kicker=K))
 
 # 7 Tasarımcı Gözüyle
 slides.append(page("""
 <h2 style="margin-top:52px">Bizce asıl yenilik<br><span class="amber">70 ton</span> değil.</h2>
-<p class="body" style="margin-top:32px">Yıllarca balya makinesini koruyan şey bir cıvataydı: kopar, makine durur. CUBIX bu işi bir parçaya değil, sensörlere ve yazılıma veriyor. Makine sorunu daha olmadan görüyor ve önlem alıyor.</p>
-<p class="body">Aynı fikir ağırlıkta da var: Tartı koymadan, hissettiği yükten balyanın ağırlığını tutturuyor.</p>
-<div class="box"><div class="t">Türkiye'de olur mu?</div><p>Claas'ın ürün müdürüne göre makine 250 beygirlik traktörle çalışıyor, ama tam verim için 400 beygir ve üstü gerekiyor. Yani bu, büyük işletmelerin ve yüklenicilerin makinesi. Yine de "kopan cıvata yerine akıllı kavrama" fikri, yerli üreticilerimizin küçük makinelerde de uygulayabileceği bir yol.</p></div>
+<p class="body" style="margin-top:32px">Balya makinesini yıllarca bir cıvata korudu: kopar, makine durur. CUBIX bu işi sensörlere ve yazılıma veriyor; sorunu olmadan görüp önlem alıyor.</p>
+<p class="body">Ağırlıkta da aynı fikir: Tartı yok, makine yükü hissederek balyayı tutturuyor.</p>
+<div class="box"><div class="t">Türkiye'de olur mu?</div><p>Claas'ın ürün müdürüne göre 250 beygirlik traktör yetiyor, tam verim için 400 beygir ve üstü gerekiyor: büyük işletme ve yüklenici makinesi. Ama "sigorta cıvatası yerine akıllı kavrama" fikri, yerli üreticilerin küçük makinelerine de taşınabilir.</p></div>
 """, idx=7, total=N, kicker="Tasarımcı gözüyle"))
 
 # 8 Kapanış
 slides.append(page(f"""
 {photo(P_MEDAL, "Görsel: CLAAS")}
 <h2 style="margin-top:40px;font-size:58px">Sizce büyük kare balya Türkiye'de ne zaman yaygınlaşır?</h2>
-<p class="lead" style="font-size:32px">Yorumlarda buluşalım! Dünyanın ödüllü tarım makinelerini herkesin anlayacağı dille anlatıyoruz. Kaydedin, takip edin.</p>
+<p class="lead" style="font-size:32px">Yorumlarda buluşalım! Ödüllü tarım makinelerini herkesin anlayacağı dille anlatıyoruz. Kaydet, takip et.</p>
 <p class="note" style="margin-top:22px;color:#9EA2A6">Kaynaklar: Claas basın bülteni, 9 Kasım 2025 · DLG, Agritechnica Innovation Award 2025 kazananları · Grainews, Claas ürün müdürü D. Moersch ile görüşme</p>
 """, dark=True, idx=8, total=N, kicker="Agritechnica 2025 · Altın madalya"))
 

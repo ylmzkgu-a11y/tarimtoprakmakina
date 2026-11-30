@@ -41,9 +41,9 @@ h1{font-family:'Inter Display';font-weight:700;font-size:84px;line-height:1.02;l
 h2{font-family:'Inter Display';font-weight:700;font-size:68px;line-height:1.05;letter-spacing:-.015em;margin-top:44px}
 .lead{font-size:36px;line-height:1.38;margin-top:28px;color:var(--ink)}
 .dark .lead{color:#E6E1D6}
-p.body{font-size:33px;line-height:1.42;margin-top:22px}
+p.body{font-size:36px;line-height:1.42;margin-top:24px}
 ul.pts{list-style:none;margin-top:26px}
-ul.pts li{font-size:32px;line-height:1.38;padding-left:44px;position:relative;margin-top:20px}
+ul.pts li{font-size:35px;line-height:1.38;padding-left:46px;position:relative;margin-top:22px}
 ul.pts li:before{content:'';position:absolute;left:0;top:16px;width:22px;height:4px;background:var(--amber)}
 .note{font-family:'Plex Mono';font-size:20px;line-height:1.45;color:var(--grey)}
 .amber{color:var(--amber)}
@@ -55,10 +55,10 @@ ul.pts li:before{content:'';position:absolute;left:0;top:16px;width:22px;height:
 .cell:nth-child(odd){border-right:2px solid var(--rule)}
 .cell:nth-child(even){padding-left:32px}
 .num{font-family:'Inter Display';font-weight:700;font-size:64px;letter-spacing:-.02em;line-height:1}
-.lbl{font-size:26px;line-height:1.35;margin-top:12px;color:#3A3D40}
+.lbl{font-size:28px;line-height:1.35;margin-top:12px;color:#3A3D40}
 .box{border:2px solid var(--ink);padding:26px 30px;margin-top:30px;background:#FBF8F2}
 .box .t{font-family:'Plex Mono';font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;font-weight:600}
-.box p{font-size:30px;line-height:1.4}
+.box p{font-size:33px;line-height:1.4}
 .swipe{font-family:'Plex Mono';font-size:24px;color:var(--amber);margin-top:26px;letter-spacing:.06em}
 """
 
